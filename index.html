@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Job Portal</h2>
+</div>
+
+<div class="container">
+
+    <!-- LEFT: JOB LIST -->
+    <div class="job-section">
+        <h3>Jobs List</h3>
+
+        <input id="search" placeholder="Search job..." onkeyup="searchJobs()">
+
+        <div id="jobList"></div>
+    </div>
+
+    <!-- RIGHT: FORM -->
+    <div class="form-box">
+        <h3>Add Job</h3>
+
+        <input id="title" placeholder="Job Title">
+        <input id="company" placeholder="Company">
+        <input id="location" placeholder="Location">
+        <input id="salary" placeholder="Salary">
+
+        <button onclick="addJob()">Add Job</button>
+    </div>
+
+</div>
+
+<!-- JOB DETAILS MODAL -->
+<div id="jobModal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">&times;</span>
+        <h2 id="dTitle"></h2>
+        <p><b>Company:</b> <span id="dCompany"></span></p>
+        <p><b>Location:</b> <span id="dLocation"></span></p>
+        <p><b>Salary:</b> ₹<span id="dSalary"></span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
